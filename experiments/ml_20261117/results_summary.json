@@ -1,0 +1,293 @@
+{
+  "project_id": "eng104",
+  "title": "A Size Prior for Correlation-Family Pooling under Proxy Shift",
+  "num_benchmarks": 11,
+  "num_methods": 9,
+  "num_seeds": 10,
+  "total_runs_main": 990,
+  "wall_clock_seconds": 72.43721839999489,
+  "environment": {
+    "python": "3.13.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.4.3",
+    "pandas": "2.3.3"
+  },
+  "input_sha256": {
+    "compas-scores-two-years.csv": "c451db85908b2f7fef1d83203bedf6b71ecda0d5af468d82ae62178f91d0cc7d",
+    "car.data": "b703a9ac69f11e64ce8c223c0a40de4d2e9d769f7fb20be5f8f2e8a619893d83",
+    "winequality-red.csv": "c9614512e980f1cbd221c796daa97f00c4898c3cd1716863abac60f6cd1a522e",
+    "winequality-white.csv": "659d419fff887f225bf977d20520bb64a64cae203e460087f809721d4430ba27"
+  },
+  "headline_metrics": [
+    {
+      "group": "Synthetic",
+      "method": "Pooled-L2",
+      "mean_ood_acc": 0.058773148148148,
+      "mean_ood_auroc": 0.01558121597457,
+      "mean_id_acc": 0.998189814814815,
+      "mean_spurious_share": 0.679176495766961,
+      "mean_compression_ratio": 0.0,
+      "mean_runtime_ms": 6.04601333179744
+    },
+    {
+      "group": "Synthetic",
+      "method": "Pooled-L1",
+      "mean_ood_acc": 0.011083333333333,
+      "mean_ood_auroc": 0.001006914630571,
+      "mean_id_acc": 0.995490740740741,
+      "mean_spurious_share": 0.920607172629743,
+      "mean_compression_ratio": 0.709722222222222,
+      "mean_runtime_ms": 44.24150000171115
+    },
+    {
+      "group": "Synthetic",
+      "method": "ElasticNet",
+      "mean_ood_acc": 0.021444444444444,
+      "mean_ood_auroc": 0.002735277127093,
+      "mean_id_acc": 0.997342592592592,
+      "mean_spurious_share": 0.833938529621957,
+      "mean_compression_ratio": 0.0,
+      "mean_runtime_ms": 45.2950466661908
+    },
+    {
+      "group": "Synthetic",
+      "method": "PCA-LogReg",
+      "mean_ood_acc": 0.062902777777778,
+      "mean_ood_auroc": 0.015649842331241,
+      "mean_id_acc": 0.997805555555556,
+      "mean_spurious_share": 0.698004344086445,
+      "mean_compression_ratio": 0.578703703703704,
+      "mean_runtime_ms": 5.27844333507043
+    },
+    {
+      "group": "Synthetic",
+      "method": "CRL-LogReg",
+      "mean_ood_acc": 0.007481481481481,
+      "mean_ood_auroc": 0.000362067520769,
+      "mean_id_acc": 0.994,
+      "mean_spurious_share": 0.967213526482264,
+      "mean_compression_ratio": 0.578703703703704,
+      "mean_runtime_ms": 41.26469000038924
+    },
+    {
+      "group": "Synthetic",
+      "method": "GroupRidge-Tolosi",
+      "mean_ood_acc": 0.341101851851852,
+      "mean_ood_auroc": 0.281742301464274,
+      "mean_id_acc": 0.995277777777778,
+      "mean_spurious_share": 0.442458899477895,
+      "mean_compression_ratio": 0.0,
+      "mean_runtime_ms": 6.684139998590885
+    },
+    {
+      "group": "Synthetic",
+      "method": "Naive-CFPP",
+      "mean_ood_acc": 0.127902777777778,
+      "mean_ood_auroc": 0.106163251130215,
+      "mean_id_acc": 0.993018518518518,
+      "mean_spurious_share": 0.666521422340758,
+      "mean_compression_ratio": 0.578703703703704,
+      "mean_runtime_ms": 5.817996667368183
+    },
+    {
+      "group": "Synthetic",
+      "method": "S-CFPP",
+      "mean_ood_acc": 0.341888888888889,
+      "mean_ood_auroc": 0.282954915528914,
+      "mean_id_acc": 0.995314814814815,
+      "mean_spurious_share": 0.442590847376415,
+      "mean_compression_ratio": 0.578703703703704,
+      "mean_runtime_ms": 5.56348000051609
+    },
+    {
+      "group": "Synthetic",
+      "method": "SW-CFPP",
+      "mean_ood_acc": 0.902060185185185,
+      "mean_ood_auroc": 0.967352425380172,
+      "mean_id_acc": 0.909027777777778,
+      "mean_spurious_share": 0.01125957579312,
+      "mean_compression_ratio": 0.578703703703704,
+      "mean_runtime_ms": 28.056723332459416
+    },
+    {
+      "group": "Engineered",
+      "method": "Pooled-L2",
+      "mean_ood_acc": 0.402013413632631,
+      "mean_ood_auroc": 0.345887767131081,
+      "mean_id_acc": 0.889887141328423,
+      "mean_spurious_share": 0.442426773062211,
+      "mean_compression_ratio": 0.0,
+      "mean_runtime_ms": 14.068985002086267
+    },
+    {
+      "group": "Engineered",
+      "method": "Pooled-L1",
+      "mean_ood_acc": 0.396857626359406,
+      "mean_ood_auroc": 0.340296280203511,
+      "mean_id_acc": 0.887446557001717,
+      "mean_spurious_share": 0.494193532338443,
+      "mean_compression_ratio": 0.403162055335968,
+      "mean_runtime_ms": 50.065265000012005
+    },
+    {
+      "group": "Engineered",
+      "method": "ElasticNet",
+      "mean_ood_acc": 0.397557300350895,
+      "mean_ood_auroc": 0.34067912516075,
+      "mean_id_acc": 0.889480377273972,
+      "mean_spurious_share": 0.49372479582416,
+      "mean_compression_ratio": 0.0,
+      "mean_runtime_ms": 50.84877499903087
+    },
+    {
+      "group": "Engineered",
+      "method": "PCA-LogReg",
+      "mean_ood_acc": 0.410172460990966,
+      "mean_ood_auroc": 0.356326134665165,
+      "mean_id_acc": 0.891114028320434,
+      "mean_spurious_share": 0.54136161204658,
+      "mean_compression_ratio": 0.66699604743083,
+      "mean_runtime_ms": 5.313190001470502
+    },
+    {
+      "group": "Engineered",
+      "method": "CRL-LogReg",
+      "mean_ood_acc": 0.374990169972376,
+      "mean_ood_auroc": 0.299924410843189,
+      "mean_id_acc": 0.878669088918199,
+      "mean_spurious_share": 0.511832502208636,
+      "mean_compression_ratio": 0.66699604743083,
+      "mean_runtime_ms": 44.617065000056755
+    },
+    {
+      "group": "Engineered",
+      "method": "GroupRidge-Tolosi",
+      "mean_ood_acc": 0.413396212328597,
+      "mean_ood_auroc": 0.362832671357235,
+      "mean_id_acc": 0.889798173356892,
+      "mean_spurious_share": 0.417970061175422,
+      "mean_compression_ratio": 0.0,
+      "mean_runtime_ms": 9.75334000249859
+    },
+    {
+      "group": "Engineered",
+      "method": "Naive-CFPP",
+      "mean_ood_acc": 0.402708359256402,
+      "mean_ood_auroc": 0.333719990037794,
+      "mean_id_acc": 0.879240972550581,
+      "mean_spurious_share": 0.443315330487876,
+      "mean_compression_ratio": 0.66699604743083,
+      "mean_runtime_ms": 4.587095000897534
+    },
+    {
+      "group": "Engineered",
+      "method": "S-CFPP",
+      "mean_ood_acc": 0.413084637782147,
+      "mean_ood_auroc": 0.360472720771345,
+      "mean_id_acc": 0.891222034193564,
+      "mean_spurious_share": 0.432581711550302,
+      "mean_compression_ratio": 0.66699604743083,
+      "mean_runtime_ms": 5.09117499968852
+    },
+    {
+      "group": "Engineered",
+      "method": "SW-CFPP",
+      "mean_ood_acc": 0.69820048279123,
+      "mean_ood_auroc": 0.746727613151586,
+      "mean_id_acc": 0.780215762884802,
+      "mean_spurious_share": 0.062085256962255,
+      "mean_compression_ratio": 0.66699604743083,
+      "mean_runtime_ms": 24.89937500358792
+    },
+    {
+      "group": "Observed",
+      "method": "Pooled-L2",
+      "mean_ood_acc": 0.631995758142494,
+      "mean_ood_auroc": 0.793063307416243,
+      "mean_id_acc": 0.776754951734513,
+      "mean_spurious_share": null,
+      "mean_compression_ratio": 0.0,
+      "mean_runtime_ms": 7.746413333370582
+    },
+    {
+      "group": "Observed",
+      "method": "Pooled-L1",
+      "mean_ood_acc": 0.622056823366976,
+      "mean_ood_auroc": 0.790289932589061,
+      "mean_id_acc": 0.778650740443506,
+      "mean_spurious_share": null,
+      "mean_compression_ratio": 0.153138528138528,
+      "mean_runtime_ms": 55.80825500025336
+    },
+    {
+      "group": "Observed",
+      "method": "ElasticNet",
+      "mean_ood_acc": 0.624660085534949,
+      "mean_ood_auroc": 0.79235434917587,
+      "mean_id_acc": 0.776751373863903,
+      "mean_spurious_share": null,
+      "mean_compression_ratio": 0.0,
+      "mean_runtime_ms": 55.854709998917926
+    },
+    {
+      "group": "Observed",
+      "method": "PCA-LogReg",
+      "mean_ood_acc": 0.634224366728064,
+      "mean_ood_auroc": 0.793795832877406,
+      "mean_id_acc": 0.776493279546891,
+      "mean_spurious_share": null,
+      "mean_compression_ratio": 0.015151515151515,
+      "mean_runtime_ms": 6.009880000783597
+    },
+    {
+      "group": "Observed",
+      "method": "CRL-LogReg",
+      "mean_ood_acc": 0.627862535270249,
+      "mean_ood_auroc": 0.791122558508699,
+      "mean_id_acc": 0.778582713232621,
+      "mean_spurious_share": null,
+      "mean_compression_ratio": 0.015151515151515,
+      "mean_runtime_ms": 56.52740166624426
+    },
+    {
+      "group": "Observed",
+      "method": "GroupRidge-Tolosi",
+      "mean_ood_acc": 0.632912998084124,
+      "mean_ood_auroc": 0.793191034889047,
+      "mean_id_acc": 0.77672093812907,
+      "mean_spurious_share": null,
+      "mean_compression_ratio": 0.0,
+      "mean_runtime_ms": 8.125836667022668
+    },
+    {
+      "group": "Observed",
+      "method": "Naive-CFPP",
+      "mean_ood_acc": 0.639437909487084,
+      "mean_ood_auroc": 0.79417179847663,
+      "mean_id_acc": 0.776482842890975,
+      "mean_spurious_share": null,
+      "mean_compression_ratio": 0.015151515151515,
+      "mean_runtime_ms": 7.619363334864222
+    },
+    {
+      "group": "Observed",
+      "method": "S-CFPP",
+      "mean_ood_acc": 0.639437909487084,
+      "mean_ood_auroc": 0.79417179847663,
+      "mean_id_acc": 0.776482842890975,
+      "mean_spurious_share": null,
+      "mean_compression_ratio": 0.015151515151515,
+      "mean_runtime_ms": 7.75943833432393
+    },
+    {
+      "group": "Observed",
+      "method": "SW-CFPP",
+      "mean_ood_acc": 0.635074316685573,
+      "mean_ood_auroc": 0.793649893664984,
+      "mean_id_acc": 0.775596126205714,
+      "mean_spurious_share": null,
+      "mean_compression_ratio": 0.015151515151515,
+      "mean_runtime_ms": 38.48910499994721
+    }
+  ]
+}
